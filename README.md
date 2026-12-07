@@ -46,7 +46,7 @@ MedKG/
 ├── kg_artifacts/
 │   └── ontology.ttl            # OWL ontology (classes, properties, alignments)
 ├── reports/
-│   └── final_report.md         # Combined 6-section academic report
+│   └── final_report.pdf        # Final academic report (PDF)
 ├── notebooks/                  # (empty) Jupyter notebooks directory
 ├── README.md
 ├── requirements.txt
